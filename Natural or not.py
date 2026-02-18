@@ -1,0 +1,7 @@
+number =int(input("Enter Number to check"))
+print("Number to be checked :", number) 
+
+if number >1:
+    print("This is a natural number")
+else:    
+    print("This is not a natural number")
